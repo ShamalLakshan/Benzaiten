@@ -1,0 +1,10 @@
+{
+  "id": "benzaiten",
+  "name": "Benzaiten",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.8",
+  "description": "Eye-safe PDF and EPUB reader for desktop and mobile with Liquid Mode reflow, image-safe dark themes, and Markdown sidecar notes.",
+  "author": "Shamal",
+  "authorUrl": "https://github.com/ShamalLakshan",
+  "isDesktopOnly": false
+}
