@@ -2,6 +2,15 @@
 
 **Benzaiten** (弁才天), named after the Japanese goddess of wisdom, eloquence, literature, and the arts, is an eye-safe PDF and EPUB reading plugin designed equally for **Obsidian Desktop and Mobile**. Read comfortably on your phone with touch gestures and reflowable pages, then revisit your highlights, snips, and structured Markdown notes on desktop without friction.
 
+## Screenshots
+
+| | |
+| :---: | :---: |
+| ![Warm Paper palette with .notes.md sidecar](screenshots/Screenshot_20261216_121031.png)<br>*Warm Paper palette alongside `.notes.md` sidecar* | ![Continuous reading in Warm Paper palette](screenshots/Screenshot_20261216_121057.png)<br>*Continuous reading in Warm Paper palette* |
+| ![Charcoal Dark palette with highlights and sidecar](screenshots/Screenshot_20261216_121207.png)<br>*Charcoal Dark palette with synced highlights* | ![Per-page Scratchpad and TOC/Annotations sidebar](screenshots/Screenshot_20261216_121307.png)<br>*Per-page Scratchpad, Annotations, and TOC sidebar* |
+| ![Floating selection popover](screenshots/Screenshot_20261216_121221.png)<br>*Selection popover (6 highlight slots, Note, Cite, Find)* | ![Palette and reading comfort menu](screenshots/Screenshot_20261216_121316.png)<br>*Palettes & reading comfort controls* |
+| ![Keyboard shortcuts modal](screenshots/Screenshot_20261216_121342.png)<br>*Built-in keyboard shortcuts cheatsheet (`?`)* | ![Keyboard shortcuts detail](screenshots/Screenshot_20261216_121347.png)<br>*Navigation, caret selection & annotation shortcuts* |
+
 ## Features
 
 ### Read Anywhere (Mobile & Desktop)
